@@ -1337,7 +1337,14 @@
       ],
       "post_count": 8,
       "fulltext_archived_at": "2026-08-04T17:10:18Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "integrated_target": "docs/Siebenwind_Wiki/06_Erzählungen/Lauten_und_anderer_Laerm.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_lauten_und_anderer_laerm.md",
+      "human_escalation_required": false,
+      "integrated_at": "2026-12-18T14:25:26Z"
     },
     {
       "board": "geschichten",
@@ -1356,7 +1363,14 @@
       ],
       "post_count": 2,
       "fulltext_archived_at": "2026-08-04T17:10:18Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "integrated_target": "docs/Siebenwind_Wiki/06_Erzählungen/Schild_des_Lichts.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_schild_des_lichts.md",
+      "human_escalation_required": false,
+      "integrated_at": "2026-12-18T14:25:26Z"
     },
     {
       "board": "geschichten",
@@ -1375,7 +1389,14 @@
       ],
       "post_count": 2,
       "fulltext_archived_at": "2026-08-04T17:10:18Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Ardanielle.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_mitmachthred_mein_erster_char.md",
+      "human_escalation_required": false,
+      "integrated_at": "2026-12-18T14:25:26Z"
     },
     {
       "board": "geschichten",
@@ -1394,7 +1415,14 @@
       ],
       "post_count": 11,
       "fulltext_archived_at": "2026-08-04T17:10:19Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "human_escalation_required": false,
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Ionas.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_lichter_im_dunklen.md",
+      "integrated_at": "2026-12-18T14:25:27Z"
     },
     {
       "board": "geschichten",
@@ -1413,7 +1441,14 @@
       ],
       "post_count": 4,
       "fulltext_archived_at": "2026-08-04T17:10:19Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "integrated_target": "docs/Siebenwind_Wiki/06_Erzählungen/Wer_trifft_hat_recht.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_wer_trifft_hat_recht.md",
+      "human_escalation_required": false,
+      "integrated_at": "2026-12-18T14:25:26Z"
     },
     {
       "board": "geschichten",
@@ -1432,7 +1467,14 @@
       ],
       "post_count": 4,
       "fulltext_archived_at": "2026-08-04T17:10:19Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "integrated_target": "docs/Siebenwind_Wiki/06_Erzählungen/Unter_der_Wuestensonne_Ras_Altanins.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_unter_der_wuestensonne_ras_altanin_s.md",
+      "human_escalation_required": false,
+      "integrated_at": "2026-12-18T14:25:26Z"
     },
     {
       "board": "geschichten",
@@ -1451,7 +1493,14 @@
       ],
       "post_count": 1,
       "fulltext_archived_at": "2026-08-04T17:10:20Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Jula_Weideneck.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_vorsichtige_schritte_auf_den_stufen.md",
+      "human_escalation_required": false,
+      "integrated_at": "2026-12-18T14:25:26Z"
     },
     {
       "board": "geschichten",
@@ -1470,7 +1519,14 @@
       ],
       "post_count": 7,
       "fulltext_archived_at": "2026-08-04T17:10:20Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Siegfried_Reinbach.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_das_licht_am_ende_des_tunnels.md",
+      "human_escalation_required": false,
+      "integrated_at": "2026-12-18T14:25:26Z"
     },
     {
       "board": "geschichten",
@@ -1489,7 +1545,14 @@
       ],
       "post_count": 1,
       "fulltext_archived_at": "2026-08-04T17:10:21Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "human_escalation_required": false,
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Lynn.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_am_teich_der_ruhe.md",
+      "integrated_at": "2026-12-18T14:25:27Z"
     },
     {
       "board": "geschichten",
@@ -1508,7 +1571,14 @@
       ],
       "post_count": 1,
       "fulltext_archived_at": "2026-08-04T17:10:21Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "human_escalation_required": false,
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Murrin_Hammerschwinger.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_kulturschock_mit_den_augen_eines_vergangenen_dwarschim.md",
+      "integrated_at": "2026-12-18T14:25:27Z"
     },
     {
       "board": "geschichten",
@@ -1527,7 +1597,14 @@
       ],
       "post_count": 1,
       "fulltext_archived_at": "2026-08-04T17:10:21Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "human_escalation_required": false,
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Siegfried_Reinbach.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_zweifel_und_sehnsucht.md",
+      "integrated_at": "2026-12-18T14:25:27Z"
     },
     {
       "board": "geschichten",
@@ -1546,7 +1623,14 @@
       ],
       "post_count": 9,
       "fulltext_archived_at": "2026-08-04T17:10:22Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "integrated_target": "docs/Siebenwind_Wiki/06_Erzählungen/Schwarze_Tage_weisse_Naechte.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_schwarze_tage_weisse_naechte.md",
+      "human_escalation_required": false,
+      "integrated_at": "2026-12-18T14:25:26Z"
     },
     {
       "board": "geschichten",
@@ -1565,7 +1649,14 @@
       ],
       "post_count": 3,
       "fulltext_archived_at": "2026-08-04T17:10:22Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "human_escalation_required": false,
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Erynnion_Comari.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_gedankengaenge.md",
+      "integrated_at": "2026-12-18T14:25:27Z"
     },
     {
       "board": "geschichten",
@@ -1584,7 +1675,14 @@
       ],
       "post_count": 1,
       "fulltext_archived_at": "2026-08-04T17:10:22Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "integrated_target": "docs/Siebenwind_Wiki/06_Erzählungen/Nachts_auf_der_Litheth.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_nachts_auf_der_litheth.md",
+      "human_escalation_required": false,
+      "integrated_at": "2026-12-18T14:25:25Z"
     },
     {
       "board": "geschichten",
@@ -1603,7 +1701,14 @@
       ],
       "post_count": 1,
       "fulltext_archived_at": "2026-08-04T17:10:23Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "reviewed_no_wiki_change",
+      "integration_status": "reviewed_no_wiki_change",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "human_escalation_required": false,
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Schneid.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_schneid_bericht_zur_neuen_insel.md",
+      "integrated_at": "2026-12-18T14:25:27Z"
     },
     {
       "board": "geschichten",
@@ -1622,7 +1727,14 @@
       ],
       "post_count": 1,
       "fulltext_archived_at": "2026-08-04T17:10:23Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "reviewed_no_wiki_change",
+      "integration_status": "reviewed_no_wiki_change",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "human_escalation_required": false,
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Schneid.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_schneids_bericht_wie_der_hauptmann_ins_bett_gekommen_ist.md",
+      "integrated_at": "2026-12-18T14:25:27Z"
     },
     {
       "board": "geschichten",
@@ -1641,7 +1753,14 @@
       ],
       "post_count": 1,
       "fulltext_archived_at": "2026-08-04T17:10:23Z",
-      "last_error": null
+      "last_error": null,
+      "review_status": "integrated",
+      "integration_status": "integrated",
+      "review_owner": "Codex / Scanner + Historian + Wiki-Schmied",
+      "human_escalation_required": false,
+      "integrated_target": "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Huns_Siebzehnruebl.md",
+      "ingestion_report": "Logs/Ingestion/2026-12-18_Forum_die_geschichte_von_huns_siebzehnruebl.md",
+      "integrated_at": "2026-12-18T14:25:27Z"
     },
     {
       "board": "geschichten",

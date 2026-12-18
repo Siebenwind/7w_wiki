@@ -21,9 +21,22 @@ report_id: fcfdf15e-fd3a-491c-ae4c-798a1c4d399d
 ## Wirken
 - **Militär:** Dienst in der Verteidigung der Bingen oder in Allianzen mit den [[Menschen]].
 
+## Kulturschock
+
+Eine Forumerzählung vom April 2019 zeigt Murrin als alten Krieger, der nach langer Zeit im [[Ödland]] in eine veränderte Welt zurückkehrt. Er erinnert sich an viele Dunkeltiefs, an Schlachten am Wall und daran, wie er gegen den Skelettfürsten nur mit den Namen dreier Götter auf den Lippen bestand: [[Arkadon]], [[Bellum]] und [[Terra]]. Als Weggefährten alter Tage nennt er Grom Eisenfaust, Bugul Felsspalter, Dolotmine, Hadhal Hammerhall, Traim Eisenblut und Grendil Tangresch. Ein eingefügter Gesprächsausschnitt zeigt seinen früheren Abschied ins Ödland mit einem Gebet im Bellumschrein.
+
+Als er zurückkehrt, berichten ihm eine Frau mit grünem Hut und ein Nordkhael, der Krieg der Götter sei vorbei, der Wall und [[Falkensee]] seien gefallen und [[Brandenstein]] sehe nun anders aus. Ein Zwerg, der sich als Mitglied des Dharkep ausgibt, nennt auf Murrins Frage nach seinem Gott erst zögernd Arkadon und dann nur noch Bellum. Er behauptet, für einen Klenrock-Dwarschim gebe es nur zwei Götter. Murrin hält all das für ein Trugbild eines Knochenhexers und verlangt, in eine Welt zurückgebracht zu werden, die sein Bart versteht.
+
+Der Text stellt den Wandel im Glauben der [[Dwarschim]] aus Murrins Sicht dar. Ob Terra nach heutigem Verständnis noch zu den Göttern der Dwarschim zählt, klärt er nicht. Die Rahmung des Originalbeitrags ist außerweltlich und wurde nicht übernommen.
+
 ## Verlinkte Themen
 - [[Dwarschim]]
+- [[Arkadon]]
+- [[Terra]]
 - [[Personenregister]]
 
 ## Referenzen
 - Primärquelle: [[Siebenwind_Bote_180]](../../Quellen/Zeitung%207w%20Bote/Siebenwind%20Bote%20180.md)
+- Forumquelle: `../../Quellen/Forum/Geschichten_aus_dem_Spiel/undated_kulturschock_mit_den_augen_eines_vergangenen_dwarschim.md`
+- Raw HTML: `../../Quellen/_ARCHIV_ORIGINAL/Forum/Geschichten_aus_dem_Spiel/109065.html`
+- Prüfbericht: `../../../Logs/Ingestion/2026-12-18_Forum_kulturschock_mit_den_augen_eines_vergangenen_dwarschim.md`

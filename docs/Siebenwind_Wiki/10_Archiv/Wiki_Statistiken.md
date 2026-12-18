@@ -5,7 +5,7 @@ category: Index
 
 # 📊 Siebenwind Kompass
 
-**Stand:** 2026-10-22 13:25
+**Stand:** 2026-12-18 14:28
 
 > Umfang des erschlossenen Wissens. Offene Fragen und Quellenlage werden gesondert ausgewiesen.
 
@@ -15,12 +15,12 @@ category: Index
 
 | Kennzahl | Wert |
 | :--- | :--- |
-| Artikel | **1418** |
-| Worte | **218,650** |
-| Durchschnittliche Artikellänge | **154 Worte** |
-| Interne Verweise (`[[...]]`) | **13,380** |
-| Vernetzungsdichte | **9.4 Links/Artikel** |
-| Personenprofile | **591** |
+| Artikel | **1427** |
+| Worte | **224,922** |
+| Durchschnittliche Artikellänge | **158 Worte** |
+| Interne Verweise (`[[...]]`) | **13,531** |
+| Vernetzungsdichte | **9.5 Links/Artikel** |
+| Personenprofile | **594** |
 
 ---
 
@@ -30,7 +30,7 @@ category: Index
 | :--- | :--- | :--- | :--- |
 | Letzte 7 Tage | 0 | - | 0 |
 | Letzte 30 Tage | 0 | 0 | 0 |
-| Letzte 90 Tage | 94 | - | 5 |
+| Letzte 90 Tage | 43 | - | 2 |
 
 ---
 
@@ -38,18 +38,18 @@ category: Index
 
 ```mermaid
 pie title Artikel pro Sektion
-    "Persönlichkeiten" : 591
-    "Magie" : 41
-    "Bestiarium" : 33
+    "Persönlichkeiten" : 594
     "Wissen" : 58
+    "Erzählungen" : 57
+    "Pantheon" : 52
     "Gesellschaft" : 56
     "Geschichte" : 70
-    "Geografie" : 58
-    "Pantheon" : 52
-    "Chronik" : 83
-    "Erzählungen" : 51
-    "Bibliothek" : 28
+    "Magie" : 41
     "Fundament" : 285
+    "Bibliothek" : 28
+    "Geografie" : 58
+    "Chronik" : 83
+    "Bestiarium" : 33
 ```
 
 ## 📚 Lesetiefe nach Sektion (Top 5)
@@ -57,7 +57,7 @@ pie title Artikel pro Sektion
 | Sektion | Artikel | Ø Worte/Artikel | Ø Links/Artikel |
 | :--- | ---: | ---: | ---: |
 | Pantheon | 52 | 415 | 10.9 |
-| Erzählungen | 51 | 345 | 9.3 |
+| Erzählungen | 57 | 363 | 9.7 |
 | Magie | 41 | 277 | 9.8 |
 | Chronik | 83 | 271 | 31.6 |
 | Wissen | 58 | 267 | 9.8 |
@@ -70,13 +70,13 @@ pie title Artikel pro Sektion
 ### Häufig verlinkte Themen
 | Thema | Verweise |
 | :--- | ---: |
-| [[Falkensee]] | 550 |
-| [[Brandenstein]] | 543 |
-| [[Siebenwind]] | 487 |
-| [[Bellum]] | 164 |
-| [[Astrael]] | 159 |
+| [[Brandenstein]] | 558 |
+| [[Falkensee]] | 554 |
+| [[Siebenwind]] | 492 |
+| [[Bellum]] | 167 |
+| [[Astrael]] | 160 |
 | [[Nortraven]] | 148 |
-| [[Vitama]] | 137 |
+| [[Vitama]] | 140 |
 
 
 ### Häufig verlinkte Persönlichkeiten
@@ -86,7 +86,7 @@ pie title Artikel pro Sektion
 | [[Custodias]] | 71 |
 | [[Waldemar_Delarie]] | 54 |
 | [[Dunvallo_Linari]] | 50 |
-| [[Solos_Nhergas]] | 45 |
+| [[Solos_Nhergas]] | 46 |
 | [[Hagen_Robaar]] | 41 |
 | [[Laske]] | 40 |
 
@@ -96,20 +96,20 @@ pie title Artikel pro Sektion
 | :--- | ---: |
 | [[Siebenwind_Bote_172]] | 20 |
 | [[Dunkeltief_29_nH]] | 19 |
-| [[Siebenwind_Bote_175]] | 19 |
 | [[Siebenwind_Bote_186]] | 19 |
+| [[Siebenwind_Bote_175]] | 19 |
 | [[Siebenwind_Bote_173]] | 18 |
-| [[Das_Ende_der_Zeit_der_Koenige]] | 17 |
 | [[Siebenwind_Bote_180]] | 17 |
+| [[Das_Ende_der_Zeit_der_Koenige]] | 17 |
 
 
 ---
 
 ## Quellenlage und offene Fragen
 
-537 von 1418 Artikeln (37.9 %) haben ein aufgelöstes `quelle`-Metadatenfeld.
+546 von 1427 Artikeln (38.3 %) haben ein aufgelöstes `quelle`-Metadatenfeld.
 Das misst Metadatenabdeckung, nicht den Anteil belegter Aussagen. Belege können auch im Text stehen.
-337 Ungeklärt-Markierungen zeigen offene Wissensfragen.
+349 Ungeklärt-Markierungen zeigen offene Wissensfragen.
 
 Linkhäufigkeit beschreibt Vernetzung; LQS beschreibt formale Qualität. Beide sind kein Wahrheitsmaß.
 Auch die Tags sind keine neue Prüf- oder Vertrauenszusage.

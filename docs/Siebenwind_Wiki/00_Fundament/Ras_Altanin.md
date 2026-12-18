@@ -25,6 +25,8 @@ Der Forumthread **„Vom Wüstenwinde verweht“** schildert ein Expeditionslage
 
 Der [[Siebenwind_Bote_194|Bote 194]] bestätigt unabhängig eine Expedition nach Ras Altanin unter dem Kommando von [[Maichellis_Wanderstern]], die Unterstützung durch [[Lazalantin]], einen Kampf Helfric von Wallenburgs gegen einen roten Lindwurm und die Rückkehr auf der Litheth. Die taktischen Erwägungen, vermuteten Motive und Fähigkeiten der Echsenwesen im Forumtext bleiben dagegen Figurenperspektive.
 
+Die Erzählung [[Unter_der_Wuestensonne_Ras_Altanins]] schildert eine weitere Fahrt der Litheth im Triar 30 n.H. Sie nennt die Hafenstadt **Sijada Manzil**, deren Rat den Besuchern die Erkundung der nördlichen Dünen unter der Bedingung erlaubte, dass kein weiteres Ei die Insel verlasse. Beschrieben werden außerdem Sklavenhaltung, Wasserknappheit, frei umherziehende Riesenskorpione und ein abwesender „Meister der Schlangen“. Auch diese Einzelheiten sind Erzählüberlieferung.
+
 ## Überlieferungsgrenzen
 
 Ras Altanins Vulkanlandschaft und die Herkunft der Lindwurmeier sind durch höherwertige Quellen gestützt. Der genaue Aufbau der Festung, die Zahl der Lindwürmer und die Deutung ihrer religiösen oder politischen Ordnung sind nicht unabhängig bestätigt. Der außerweltliche Auftakt des Forumthreads wurde nicht in den Artikel übernommen.
@@ -36,6 +38,7 @@ Ras Altanins Vulkanlandschaft und die Herkunft der Lindwurmeier sind durch höhe
 - [[Petrichor]]
 - [[Akassvae]]
 - [[Brandenstein]]
+- [[Unter_der_Wuestensonne_Ras_Altanins]]
 
 ## Referenzen
 
@@ -44,5 +47,6 @@ Ras Altanins Vulkanlandschaft und die Herkunft der Lindwurmeier sind durch höhe
 - Expeditionsbestätigung: `../../Quellen/Zeitung 7w Bote/Siebenwind Bote 194.md`
 - Forumüberlieferung: `../../Quellen/Forum/Geschichten_aus_dem_Spiel/undated_mitmachthread_vom_w_stenwinde_verweht.md`
 - Raw HTML: `../../Quellen/_ARCHIV_ORIGINAL/Forum/Geschichten_aus_dem_Spiel/109430.html`
+- Forumüberlieferung Sijada Manzil: `../../Quellen/Forum/Geschichten_aus_dem_Spiel/undated_unter_der_w_stensonne_ras_altanin_s.md`
 
 > [!ABSTRACT] Prüfbericht verfügbar: `../../../Logs/Ingestion/2026-08-23_Forum_mitmachthread_vom_wuestenwinde_verweht.md` (ID: fb44f6d3-b748-408e-8b28-1056fde0c9ae)

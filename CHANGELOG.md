@@ -1,5 +1,16 @@
 # Changelog
 
+#### [2026-12-18.01] - Siebzehn Forumgeschichten eingepflegt
+### Prioritaet: P2
+### Hinzugefügt
+- Alle 17 volltextarchivierten, bisher ungeprüften Quellen aus „Geschichten aus dem Spiel“ sind ausgewertet. Neu sind die Erzählungen „Unter der Wüstensonne Ras Altanins“, „Wer trifft, hat recht“, „Schwarze Tage, weiße Nächte“, „Schild des Lichts“, „Lauten und anderer Lärm“ und „Nachts auf der Litheth“ sowie die Personenseiten Siegfried Reinbach, Ardanielle und Jula Weideneck.
+- Ionas, Erynnion Comari, Huns Siebzehnrübl, Lynn, Murrin Hammerschwinger und Ras Altanin wurden um die neuen Überlieferungen ergänzt. Jede Quelle hat einen Prüfbericht unter `Logs/Ingestion/2026-12-18_Forum_*`.
+- Zwei Schneid-Berichte sind im Archiv leer und wurden ohne Wiki-Änderung abgeschlossen.
+### Offen
+- Ob Custodias (Bote 186) und Guntram Sonnacker („Custodas“) dieselbe Person sind, ist ungeklärt und als Frage gemeldet. Ebenso offen: ob die Erzählfigur in „Schild des Lichts“ Vencurius ist.
+### Validiert
+- `audit` ohne Befund; 31 von 33 Standardsuiten bestanden. `pages-backlog-historian-contract` und `pages-link-contract` scheitern wie auf `main` am fehlenden lokalen `pages_health.json`.
+
 #### [2026-10-22.01] - Leserrelease abschließen und Karamir berichtigen
 ### Prioritaet: P1
 ### Behoben
