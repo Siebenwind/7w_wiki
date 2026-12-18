@@ -1,7 +1,7 @@
 ---
 uuid: 6af36c09-c985-4de8-9dc5-9680b9de9b5b
 status: ACTIVE
-updated_at: 2026-10-22T11:25:08Z
+updated_at: 2026-12-18T14:28:06Z
 epistemic: "#meta"
 ---
 
@@ -13,15 +13,32 @@ Zentrales Tracking fuer Ingestion-Auswertungen (wer/wann/wie + Scoreprofil).
 
 ## Snapshot
 
-- Reports gesamt: 120
-- Reports mit Tracking-Kernfeldern: 120
-- Reports mit LQS: 114
-- Dominante Score-Cluster: 2/2/4/2/4 (35), 5/5/5/4/4 (16), 4/4/5/4/4 (14)
+- Reports gesamt: 137
+- Reports mit Tracking-Kernfeldern: 137
+- Reports mit LQS: 129
+- Dominante Score-Cluster: 2/2/4/2/4 (44), 5/5/5/4/4 (16), 4/4/5/4/4 (14)
 
 ## Register
 
 | Report | Quelle | Ausgewertet von | Auswertungszeitpunkt (UTC) | Workflow/Skill | Dispatch | LQS | Profil |
 |---|---|---|---|---|---|---|---|
+| `Logs/Ingestion/2026-12-18_Forum_am_teich_der_ruhe.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_am_teich_der_ruhe.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/3/4 |
+| `Logs/Ingestion/2026-12-18_Forum_das_licht_am_ende_des_tunnels.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_das_licht_am_ende_des_tunnels.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/2/4 |
+| `Logs/Ingestion/2026-12-18_Forum_die_geschichte_von_huns_siebzehnruebl.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_die_geschichte_von_huns_siebzehnr_bl.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/3/4 |
+| `Logs/Ingestion/2026-12-18_Forum_gedankengaenge.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_gedankeng_nge.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/3/4 |
+| `Logs/Ingestion/2026-12-18_Forum_kulturschock_mit_den_augen_eines_vergangenen_dwarschim.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_kulturschock_mit_den_augen_eines_vergangenen_dwarschim.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/3/4 |
+| `Logs/Ingestion/2026-12-18_Forum_lauten_und_anderer_laerm.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_lauten_und_anderer_l_rm.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/2/4 |
+| `Logs/Ingestion/2026-12-18_Forum_lichter_im_dunklen.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_lichter_im_dunklen.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/3/4 |
+| `Logs/Ingestion/2026-12-18_Forum_mitmachthred_mein_erster_char.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_mitmachthred_mein_erster_char.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/2/4 |
+| `Logs/Ingestion/2026-12-18_Forum_nachts_auf_der_litheth.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_nachts_auf_der_litheth.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/2/4 |
+| `Logs/Ingestion/2026-12-18_Forum_schild_des_lichts.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_schild_des_lichts.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/2/4 |
+| `Logs/Ingestion/2026-12-18_Forum_schneid_bericht_zur_neuen_insel.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_schneid_bericht_zur_neuen_insel.md | Claude / Scanner | 2026-12-18T15:45:00Z | N/A | N/A | N/A | N/A |
+| `Logs/Ingestion/2026-12-18_Forum_schneids_bericht_wie_der_hauptmann_ins_bett_gekommen_ist.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_schneids_bericht_wie_der_hauptmann_ins_bett_gekommen_ist.md | Claude / Scanner | 2026-12-18T15:45:00Z | N/A | N/A | N/A | N/A |
+| `Logs/Ingestion/2026-12-18_Forum_schwarze_tage_weisse_naechte.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_schwarze_tage_wei_e_n_chte.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/2/4 |
+| `Logs/Ingestion/2026-12-18_Forum_unter_der_wuestensonne_ras_altanin_s.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_unter_der_w_stensonne_ras_altanin_s.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/2/4 |
+| `Logs/Ingestion/2026-12-18_Forum_vorsichtige_schritte_auf_den_stufen.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_vorsichtige_schritte_auf_den_stufen.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/2/4 |
+| `Logs/Ingestion/2026-12-18_Forum_wer_trifft_hat_recht.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_wer_trifft_hat_recht.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/2/4 |
+| `Logs/Ingestion/2026-12-18_Forum_zweifel_und_sehnsucht.md` | Quellen/Forum/Geschichten_aus_dem_Spiel/undated_zweifel_amp_sehnsucht.md | Claude / Scanner + Historian + Wiki-Schmied | 2026-12-18T15:45:00Z | N/A | N/A | 4.0 | 2/2/4/3/4 |
 | `Logs/Ingestion/2026-08-23_Forum_ein_gewoehnlicher_diener_der_viere.md` | docs/Quellen/Forum/Geschichten_aus_dem_Spiel/undated_ein_gew_hnlicher_diener_der_viere.md | Ingestor / Scanner + quellenkritischer Zwei-Pass-Vergleich | 2026-08-23T23:00:00Z | N/A | N/A | N/A | N/A |
 | `Logs/Ingestion/2026-08-23_Forum_von_gruenen_fluegeln_und_wuetenden_zwergen.md` | docs/Quellen/Forum/Geschichten_aus_dem_Spiel/undated_von_gr_nen_fl_geln_und_w_tenden_zwergen.md | Ingestor / Scanner + quellenkritischer Vergleich | 2026-08-23T22:55:00Z | N/A | `MSG-2026-0228` | N/A | N/A |
 | `Logs/Ingestion/2026-08-23_Forum_mitmachthread_vom_wuestenwinde_verweht.md` | docs/Quellen/Forum/Geschichten_aus_dem_Spiel/undated_mitmachthread_vom_w_stenwinde_verweht.md | Ingestor / Scanner + quellenkritischer Vergleich | 2026-08-23T22:50:00Z | N/A | `MSG-2026-0228` | N/A | N/A |
@@ -109,8 +126,8 @@ Zentrales Tracking fuer Ingestion-Auswertungen (wer/wann/wie + Scoreprofil).
 | `Logs/Ingestion/2026-02-16_Die_Stadtchronik_Rohehafens.md` | Die Stadtchronik Rohehafens.md (`../../Quellen/Bibliothek%20Astrael/Die%20Stadtchronik%20Rohehafens.md`) | Antigravity | 2026-02-16 | N/A | N/A | 8 | 4/4/5/4/4 |
 | `Logs/Ingestion/2026-02-16_Die_Verbrennung_des_heiligen_Markus.md` | Die Verbrennung des heiligen Markus.md (`../../Quellen/Spielergeschichten/Die%20Verbrennung%20des%20heiligen%20Markus.md`) | Antigravity | 2026-02-16 | N/A | N/A | 8 | 4/4/5/4/4 |
 | `Logs/Ingestion/2026-02-16_Die_Werke_des_Barath_Or.md` | Die Werke des Barath Or.md (`../../Quellen/Bibliothek%20Astrael/Die%20Werke%20des%20Barath%20Or.md`) | Antigravity | 2026-02-16 | N/A | N/A | 9 | 5/4/5/4/4 |
-| `Logs/Ingestion/2026-02-16_Divinum_et_Elementum_Von_der_Substanz_der_Götter_und_der_Elementarherren.md` | Divinum et Elementum Von der Substanz der Götter und der Elementarherren.md (`../../Quellen/Bibliothek%20Astrael/Divinum%20et%20Elementum%20Von%20der%20Substanz%20der%20Go%CC%88tter%20und%20der%20Elementarherren.md`) | Antigravity | 2026-02-16 | N/A | N/A | 9 | 5/4/5/4/4 |
-| `Logs/Ingestion/2026-02-16_Dunkeltief-_Vänskap.md` | Dunkeltief- Vänskap.md (`../../Quellen/Spielergeschichten/Dunkeltief-%20Va%CC%88nskap.md`) | Antigravity | 2026-02-16 | N/A | N/A | 8 | 4/4/5/4/4 |
+| `Logs/Ingestion/2026-02-16_Divinum_et_Elementum_Von_der_Substanz_der_Götter_und_der_Elementarherren.md` | Divinum et Elementum Von der Substanz der Götter und der Elementarherren.md (`../../Quellen/Bibliothek%20Astrael/Divinum%20et%20Elementum%20Von%20der%20Substanz%20der%20Go%CC%88tter%20und%20der%20Elementarherren.md`) | Antigravity | 2026-02-16 | N/A | N/A | 9 | 5/4/5/4/4 |
+| `Logs/Ingestion/2026-02-16_Dunkeltief-_Vänskap.md` | Dunkeltief- Vänskap.md (`../../Quellen/Spielergeschichten/Dunkeltief-%20Va%CC%88nskap.md`) | Antigravity | 2026-02-16 | N/A | N/A | 8 | 4/4/5/4/4 |
 | `Logs/Ingestion/2026-02-16_Dunvallo_Linari_-_Alte_Magietheorie.md` | Dunvallo Linari - Alte Magietheorie.md (`../../Quellen/Bibliothek%20Toran%20Dur/Dunvallo%20Linari%20-%20Alte%20Magietheorie.md`) | Antigravity | 2026-02-16 | N/A | N/A | 10 | 5/5/5/4/4 |
 | `Logs/Ingestion/2026-02-16_Dunvallo_Linari_-_Magietheoretische_Grundlagen_zur_Zauberwirkung_Matrixtheorie.md` | Dunvallo Linari - Magietheoretische Grundlagen zur Zauberwirkung Matrixtheorie.md (`../../Quellen/Bibliothek%20Toran%20Dur/Dunvallo%20Linari%20-%20Magietheoretische%20Grundlagen%20zur%20Zauberwirkung%20Matrixtheorie.md`) | Antigravity | 2026-02-16 | N/A | N/A | 10 | 5/5/5/4/4 |
 | `Logs/Ingestion/2026-02-15_Abschied_und_Verrat.md` | [Abschied_und_Verrat.md](../../Quellen/Spielergeschichten/Abschied_und_Verrat.md) | Antigravity | 2026-02-15 | N/A | N/A | 7 | 4/3/4/3/3 |

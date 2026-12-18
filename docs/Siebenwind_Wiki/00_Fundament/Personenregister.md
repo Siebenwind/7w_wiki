@@ -2,7 +2,7 @@
 uuid: d173e080-a2dd-42ec-b616-f7f614fa9368
 title: Personenregister
 category: Allgemein
-letzter_check: 2026-08-06
+letzter_check: 2026-12-18
 ---
 # Personenregister
 
@@ -605,3 +605,6 @@ Dieses Register dient der Erfassung aller namentlich erwähnten oder relevanten 
 | [[Fogrim_Goldaxt]] | Schmied (Arkadons Schmiede) | [Bartanatomie] | Historisch | #überlieferung |
 | [[Allakath]] | Adeptus minor (ir hires ita'Glur) / Autor | [Magie - Etikette] | Historisch | #überlieferung |
 | [[Zwilfy_Wyrfel]] | Vagabundin / Musikerin / angehende Magierin | Forum 103300 | 26–27 n.H. | #perspektive |
+| [[Ardanielle]] | Auenelfe / Weberin / Aushilfsheilerin ([[Avindhrell]]) | Forum 109282 | Frühzeit Avindhrells | #forum / #perspektive |
+| [[Jula_Weideneck]] | junge Frau / Hospitalhelferin | Forum 109195 | unbestimmt | #forum / #perspektive |
+| [[Siegfried_Reinbach]] | Alchemist (Laden Mandragora, [[Brandenstein]]) | Forum 109068 / 109020 | 30 n.H. | #forum / #perspektive |

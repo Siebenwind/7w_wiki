@@ -1,25 +1,28 @@
 ---
+title: "Vorsichtige Schritte auf den Stufen"
+status: archiviert
+epistemic: "#forum"
 source: "http://schnellerwind.mind.de/Foren/phpBB3/viewtopic.php?f=27&t=109195"
 source_url: "http://schnellerwind.mind.de/Foren/phpBB3/viewtopic.php?f=27&t=109195"
-title: "Vorsichtige Schritte auf den Stufen"
 date: 2019-06-08
 type: Forum Entry
-epistemic: "#forum"
-status: archiviert
 forum: "Geschichten aus dem Spiel"
 forum_id: 27
 topic_id: 109195
 content_status: fulltext_archived
-review_status: triage_ready
-review_owner: Scout
+review_status: integrated
+review_owner: Codex / Scanner + Historian + Wiki-Schmied
 human_escalation_required: false
+integration_status: integrated
+integrated_target: "docs/Siebenwind_Wiki/07_Persoenlichkeiten/Jula_Weideneck.md"
+ingestion_report: "Logs/Ingestion/2026-12-18_Forum_vorsichtige_schritte_auf_den_stufen.md"
+integrated_at: "2026-12-18T14:25:26Z"
 archived_at: "2026-08-04T17:10:20Z"
 post_count: 1
 topic_pages_archived: 1
 raw_html_refs:
   - "docs/Quellen/_ARCHIV_ORIGINAL/Forum/Geschichten_aus_dem_Spiel/109195.html"
 ---
-
 # Vorsichtige Schritte auf den Stufen
 
 _Archivierter Volltext aus dem Siebenwind-Forum. Diese Quelle ist ein Forum-/Perspektivtext und nicht automatisch kanonisiert._

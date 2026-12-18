@@ -1,25 +1,28 @@
 ---
+title: "Unter der Wüstensonne Ras Altanin's"
+status: archiviert
+epistemic: "#forum"
 source: "http://schnellerwind.mind.de/Foren/phpBB3/viewtopic.php?f=27&t=109190"
 source_url: "http://schnellerwind.mind.de/Foren/phpBB3/viewtopic.php?f=27&t=109190"
-title: "Unter der Wüstensonne Ras Altanin's"
 date: 2019-06-05
 type: Forum Entry
-epistemic: "#forum"
-status: archiviert
 forum: "Geschichten aus dem Spiel"
 forum_id: 27
 topic_id: 109190
 content_status: fulltext_archived
-review_status: triage_ready
-review_owner: Scout
+review_status: integrated
+review_owner: Codex / Scanner + Historian + Wiki-Schmied
 human_escalation_required: false
+integration_status: integrated
+integrated_target: "docs/Siebenwind_Wiki/06_Erzählungen/Unter_der_Wuestensonne_Ras_Altanins.md"
+ingestion_report: "Logs/Ingestion/2026-12-18_Forum_unter_der_wuestensonne_ras_altanin_s.md"
+integrated_at: "2026-12-18T14:25:26Z"
 archived_at: "2026-08-04T17:10:19Z"
 post_count: 4
 topic_pages_archived: 1
 raw_html_refs:
   - "docs/Quellen/_ARCHIV_ORIGINAL/Forum/Geschichten_aus_dem_Spiel/109190.html"
 ---
-
 # Unter der Wüstensonne Ras Altanin's
 
 _Archivierter Volltext aus dem Siebenwind-Forum. Diese Quelle ist ein Forum-/Perspektivtext und nicht automatisch kanonisiert._
