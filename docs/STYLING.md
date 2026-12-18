@@ -23,14 +23,18 @@ Asset-Regel:
 
 ## Designrichtung
 
-- Serioeser Archiv-Look mit Silberstift-Linien und sparsamen Roetel-Akzenten
-- Subtile Ornamente statt schwerer Flaechen
-- Fokus auf Lesbarkeit, Orientierung und langfristige Wartbarkeit
+**Nachtarchiv** (gewaehlt im Dezember 2026): Kerzenlicht, Gold und Schiefer.
+
+- Standard ist die dunkle Darstellung (`slate`): Grund `#121419`, Flaechen `#1a1d23`, Text `#ede3cf`, Gold `#d4a84b`. Die helle Darstellung (`default`) ist der Lesesaal bei Tag mit dunklem Gold `#7a5a1e`.
+- Kopfzeile, Reiter und Suchleiste bleiben in beiden Darstellungen nachtdunkel.
+- Schriften: Cinzel fuer Titel und Navigation, Crimson Pro fuer Lesetext. Beide liegen selbst gehostet unter `docs/assets/fonts/` (SIL Open Font License), es werden keine externen Schriftdienste geladen.
+- Startseite: Inselkarte als abgedunkelter Hero, Siegel, ein Zitat aus den Quellen und die zehn Kammern als Bildkacheln (`docs/assets/nachtarchiv/`).
+- Texte der Welt tragen das Design: Zitate werden woertlich aus den Quellen uebernommen.
 
 ## Mobile Mindestregeln
 
 - Die Startseite zeigt bei 390 × 844 Pixeln Suche und mindestens einen konkreten Themeneinstieg ohne Scrollen.
-- Kartenraster werden auf schmalen Ansichten einspaltig.
+- Textkarten werden auf schmalen Ansichten einspaltig, die Bildkacheln der Kammern zweispaltig.
 - Tabellen und Mermaid-Diagramme bleiben im Inhaltsbereich und erhalten bei Bedarf einen horizontalen Scrollbereich.
 - Primaere Bedienelemente bieten mindestens 44 Pixel Beruehrungshoehe.
 

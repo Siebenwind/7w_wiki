@@ -1,13 +1,18 @@
-/* Shared archive tokens. Scheme values are the sole color authority. */
-:root, [data-md-color-scheme="default"] {
-  --sw-bg: #f4f0e8; --sw-paper: #fffdf8; --sw-ink: #302b28;
-  --sw-muted: #665a52; --sw-roetel: #793e36; --sw-border: #d4c9bb;
-  --sw-soft: #eae2d7; --sw-focus: #164f91;
-}
+/* Shared archive tokens. Scheme values are the sole color authority.
+   Nachtarchiv: slate is the default night scheme (candlelight, gold, slate);
+   "default" is the lighter reading room by day. */
+@import url("../fonts/fonts.css");
 [data-md-color-scheme="slate"] {
-  --sw-bg: #1f2023; --sw-paper: #292a2e; --sw-ink: #eee7dc;
-  --sw-muted: #c7bdb0; --sw-roetel: #edafa0; --sw-border: #68605b;
-  --sw-soft: #36363b; --sw-focus: #9ccaff;
+  --sw-bg: #121419; --sw-paper: #1a1d23; --sw-ink: #ede3cf;
+  --sw-muted: #b3a994; --sw-roetel: #d4a84b; --sw-border: #3a3428;
+  --sw-soft: #22252c; --sw-focus: #f0cf7e; --sw-head: #f3e7c9;
+  --sw-night: #121419; --sw-on-gold: #121419; --sw-gold-soft: #d4a84b33;
+}
+:root, [data-md-color-scheme="default"] {
+  --sw-bg: #efe7d6; --sw-paper: #fbf6ec; --sw-ink: #2a2620;
+  --sw-muted: #5e5446; --sw-roetel: #7a5a1e; --sw-border: #d6c9ae;
+  --sw-soft: #f2ead9; --sw-focus: #164f91; --sw-head: #2a2017;
+  --sw-night: #121419; --sw-on-gold: #fbf6ec; --sw-gold-soft: #7a5a1e22;
 }
 :root { --sw-radius: 10px; }
 html { scroll-padding-top: 8rem; }

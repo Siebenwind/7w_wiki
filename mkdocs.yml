@@ -28,18 +28,18 @@ theme:
   logo: assets/logo.png
   favicon: assets/favicon.ico
   palette:
-    - scheme: default
-      primary: custom
-      accent: red
-      toggle:
-        icon: material/brightness-7
-        name: Dunkle Darstellung
     - scheme: slate
-      primary: black
-      accent: gold
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Helle Darstellung
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Nachtarchiv
   features:
     - navigation.tabs
     - navigation.tabs.sticky
