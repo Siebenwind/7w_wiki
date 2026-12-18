@@ -17,7 +17,7 @@
 .hero-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
 .hero-action, .sw-button { display: inline-flex; align-items: center; min-height: 44px; padding: .5rem .9rem; border: 1px solid var(--sw-border); border-radius: 6px; }
 .activity-meta { color: var(--sw-muted); font-size: .8rem; }
-.sw-search-bar { position: sticky; top: 2.4rem; z-index: 3; background: var(--sw-paper); border-bottom: 1px solid var(--sw-border); padding: .4rem max(1rem,calc((100% - 1200px)/2)); }
+.sw-search-bar { position: sticky; top: 2.4rem; z-index: 3; background: var(--sw-night); border-bottom: 1px solid #2e2a22; padding: .4rem max(1rem,calc((100% - 1200px)/2)); }
 .sw-search-form { display: flex; gap: .4rem; max-width: 44rem; margin: auto; }
 .sw-search-form input[type=search], .sw-results-form input, .sw-results-form select { min-width: 0; flex: 1; width: 100%; border: 1px solid var(--sw-border); border-radius: 5px; padding: .55rem; background: var(--sw-bg); color: var(--sw-ink); font: inherit; font-size: 16px; min-height: 44px; }
 .sw-search-form button, .sw-results-form button, .sw-pagination button { min-height: 44px; padding: .45rem .8rem; background: var(--sw-roetel); color: var(--sw-paper); border-radius: 5px; font: inherit; cursor: pointer; }
@@ -43,5 +43,32 @@
 .sw-article-context summary, .sw-diagram-text summary { min-height: 44px; cursor: pointer; }
 .sw-article-context a { display: inline-flex; align-items: center; min-height: 44px; }
 @media (max-width:48em) { .portal-grid, .featured-grid, .activity-grid { grid-template-columns: minmax(0,1fr); } .hero-subtitle { font-size: .85rem; } .sw-search-bar { padding: .3rem .7rem; } }
+/* Nachtarchiv home: map hero, ten chambers, a word from the shelves. */
+.sw-search-form button { background: #d4a84b; color: #121419; font-family: 'Cinzel', Georgia, serif; font-weight: 700; letter-spacing: .1em; }
+.md-content__inner:has(.na-hero) { background: transparent; border: 0; padding-top: 0; }
+.na-hero { position: relative; overflow: hidden; margin: 0 -2rem 1.5rem; padding: 3.2rem 1.5rem 2.8rem; text-align: center; color: #ede3cf; background: #121419; isolation: isolate; }
+.na-hero::before { content: ""; position: absolute; inset: 0; z-index: -2; background: url("nachtarchiv/karte.jpg") center / cover; filter: brightness(.34) sepia(.6) contrast(1.15); }
+.na-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse at 50% 45%, #12141900 0%, #121419d9 75%); }
+.na-seal { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; border: 1px solid #d4a84b; filter: sepia(.4) brightness(.9); }
+.md-typeset .na-kicker { margin: .8rem 0 .2rem; font-family: 'Cinzel', Georgia, serif; font-size: .7rem; letter-spacing: .4em; color: #d4a84b; }
+.md-typeset .na-hero h1 { margin: 0; font-size: clamp(1.8rem, 9.5vw, 4.6rem); font-weight: 600; letter-spacing: .05em; color: #f3e7c9; }
+.md-typeset .na-hero .na-lead { max-width: 34rem; margin: .8rem auto 0; font-size: 1.2rem; font-style: italic; color: #d8ccb2; }
+.md-typeset h2.na-rule { display: flex; align-items: center; gap: 1rem; font-size: 1.15rem; letter-spacing: .16em; text-transform: uppercase; }
+.md-typeset h2.na-rule::before, .md-typeset h2.na-rule::after { content: ""; flex: 1; height: 1px; background: var(--sw-border); }
+.na-chambers { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .9rem; margin: 1rem 0 2rem; }
+.md-typeset a.na-chamber { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; padding: 0; border: 1px solid var(--sw-border); border-radius: 2px; background: #1c1f26; color: #f3e7c9; text-decoration: none; }
+.na-chamber img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.45) sepia(.5); transition: filter .3s, transform .6s; }
+.na-chamber:hover img, .na-chamber:focus-visible img { filter: brightness(.7) sepia(.3); transform: scale(1.04); }
+.na-chamber span { position: absolute; inset: auto 0 0; padding: 1rem .8rem .8rem; background: linear-gradient(to top, #121419f2, #12141900); }
+.md-typeset .na-chamber h3 { margin: 0; font-size: .95rem; letter-spacing: .08em; color: #f3e7c9; }
+.md-typeset .na-chamber p { margin: .1rem 0 0; font-size: .8rem; line-height: 1.3; color: #d8ccb2; }
+.na-shelf { margin: 2rem 0; padding: 1.4rem 1.6rem; border: 1px solid var(--sw-border); background: var(--sw-soft); text-align: center; }
+.md-typeset .na-shelf .na-kicker { margin-top: 0; color: var(--sw-roetel); }
+.md-typeset .na-shelf blockquote { margin: .6rem 0; }
+.na-shelf figcaption { color: var(--sw-muted); font-size: .9rem; }
+.md-typeset .activity-card h3 { font-family: 'Crimson Pro', Georgia, serif; letter-spacing: 0; font-size: 1.2rem; }
+.activity-meta { font-family: 'Cinzel', Georgia, serif; letter-spacing: .12em; }
+@media (max-width: 76em) { .na-chambers { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 48em) { .na-hero { margin: 0 -.8rem 1rem; padding: 1.6rem 1rem 1.4rem; } .na-seal { width: 56px; height: 56px; } .md-typeset .na-hero .na-lead { font-size: 1rem; } .na-chambers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; } .md-content__inner:has(.na-hero) { padding-left: .8rem; padding-right: .8rem; } .md-typeset h2.na-rule { font-size: .95rem; letter-spacing: .12em; gap: .6rem; } }
 /* The overflow belongs to the table wrapper, never the whole page. */
 .md-typeset__table { overflow-x: auto; }

@@ -1,5 +1,13 @@
 # Changelog
 
+#### [2026-12-18.01] - Nachtarchiv: neues Erscheinungsbild
+### Prioritaet: P2
+### Geaendert
+- Das Wiki erscheint standardmaessig im dunklen Nachtarchiv (Schiefer, Gold, Kerzenlicht); die helle Darstellung bleibt ueber den Schalter erreichbar.
+- Cinzel und Crimson Pro sind selbst gehostet und ersetzen Systemschrift und Georgia.
+- Die Startseite zeigt die Inselkarte als Hero, ein Zitat der Homepage, die zehn Kammern als Bildkacheln und ein Wort aus dem Tagesgebet.
+- Der Browsertest prueft die Nachtdarstellung als erste Farbwahl.
+
 #### [2026-10-22.01] - Leserrelease abschließen und Karamir berichtigen
 ### Prioritaet: P1
 ### Behoben

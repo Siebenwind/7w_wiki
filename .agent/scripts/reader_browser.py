@@ -33,13 +33,13 @@ def main():
         for engine in ['chromium','firefox','webkit']:
             browser = getattr(p,engine).launch()
             for width in [320,390,768,1024,1440]:
-                for scheme in ['default','slate']:
+                for scheme in ['slate','default']:  # Nachtarchiv (slate) is the first scheme
                     page = browser.new_page(viewport={'width':width,'height':844})
                     page.set_default_timeout(8000)
                     name=f'{engine}-{width}-{scheme}'
                     try:
                         page.goto(base)
-                        if scheme=='slate': page.locator('label[for="__palette_1"]').click()
+                        if scheme=='default': page.locator('label[for="__palette_1"]').click()
                         expect(page.locator('body')).to_have_attribute('data-md-color-scheme',scheme)
                         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'horizontal page overflow'
                         assert page.locator('#sw-query').bounding_box()['height']>=44
